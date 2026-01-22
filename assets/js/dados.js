@@ -1,67 +1,153 @@
 const noticias = [
     // --- CARROSSEL (6 NOTÍCIAS) ---
     { 
-        id: 101, titulo: "ALERTA: Defesa Civil de Campina Grande do Sul emite aviso de tempestades severas", 
-        resumo: "(Fonte: Simepar/Defesa Civil)", 
-        categoria: "segurança", imagem: "https://images.unsplash.com/photo-1512511708753-3150cd2ec8ee?q=80&w=1200", 
-        data: "13/01/2026", destaque: false, noCarrossel: true 
+        id: 201,
+        titulo: "TEMPESTADE FORTE: Defesa Civil emite alerta para Curitiba e Região Metropolitana",
+        resumo: "(Fonte: Simepar / Defesa Civil do Paraná)",
+        categoria: "segurança",
+        imagem: "https://images.unsplash.com/photo-1500674425229-f692875b0ab7?q=80&w=1200",
+        data: "22/01/2026",
+        destaque: false,
+        noCarrossel: true
     },
     { 
-        id: 102, titulo: "FESTA DO CAQUI 2026: Prefeitura anuncia expansão do Parque de Eventos para shows nacionais", 
-        resumo: "(Fonte: Sec. de Turismo)", 
-        categoria: "local", imagem: "https://images.unsplash.com/photo-1611080626919-7cf5a9dbab5b?q=80&w=1200", 
-        data: "13/01/2026", destaque: false, noCarrossel: true 
+        id: 202,
+        titulo: "VÍDEO VIRAL: Tornado é registrado em São José dos Pinhais e assusta moradores",
+        resumo: "(Fonte: Defesa Civil / Redes Sociais)",
+        categoria: "segurança",
+        imagem: "https://images.unsplash.com/photo-1500673922987-e212871fec22?q=80&w=1200",
+        data: "22/01/2026",
+        destaque: false,
+        noCarrossel: true
     },
     { 
-        id: 103, titulo: "MERCADO DE TRABALHO: Multinacional de logística abre 150 novas vagas no Jardim Paulista", 
-        resumo: "(Fonte: Agência do Trabalhador)", 
-        categoria: "economia", imagem: "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=1200", 
-        data: "12/01/2026", destaque: false, noCarrossel: true 
+        id: 203,
+        titulo: "OBRAS NA RMC: Contorno Norte tem interdições e trânsito intenso nesta semana",
+        resumo: "(Fonte: DER-PR)",
+        categoria: "infraestrutura",
+        imagem: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200",
+        data: "21/01/2026",
+        destaque: false,
+        noCarrossel: true
     },
     { 
-        id: 104, titulo: "REFORÇO NA SEGURANÇA: Guarda Municipal recebe blindagem e novas viaturas de alta potência", 
-        resumo: "(Fonte: Secretaria de Defesa Social)", 
-        categoria: "segurança", imagem: "https://www.seguranca.pr.gov.br/sites/default/arquivos_restritos/files/imagem/2023-08/falcao.jpg", 
-        data: "12/01/2026", destaque: false, noCarrossel: true 
+        id: 204,
+        titulo: "SEGURANÇA REFORÇADA: PM intensifica operações em Curitiba e cidades da RMC",
+        resumo: "(Fonte: Polícia Militar do Paraná)",
+        categoria: "segurança",
+        imagem: "https://www.seguranca.pr.gov.br/sites/default/arquivos_restritos/files/imagem/2023-08/falcao.jpg",
+        data: "21/01/2026",
+        destaque: false,
+        noCarrossel: true
     },
     { 
-        id: 105, titulo: "CAMPANHA DE SAÚDE: Campina Grande do Sul atinge meta recorde de vacinação infantil", 
-        resumo: "(Fonte: Ministério da Saúde/SMS)", 
-        categoria: "saúde", imagem: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=1200", 
-        data: "11/01/2026", destaque: false, noCarrossel: true 
+        id: 205,
+        titulo: "SAÚDE EM ALERTA: Aumento de casos de viroses preocupa hospitais da Grande Curitiba",
+        resumo: "(Fonte: Secretaria de Estado da Saúde)",
+        categoria: "saúde",
+        imagem: "https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?q=80&w=1200",
+        data: "20/01/2026",
+        destaque: false,
+        noCarrossel: true
     },
     { 
-        id: 106, titulo: "TURISMO ECOLÓGICO: Pico Paraná registra movimentação intensa e reforço na fiscalização do IAT", 
-        resumo: "(Fonte: IAT/Pico Paraná)", 
-        categoria: "local", imagem: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1200", 
-        data: "11/01/2026", destaque: false, noCarrossel: true 
+        id: 206,
+        titulo: "TURISMO EM ALTA: Pico Paraná registra recorde de visitantes no verão",
+        resumo: "(Fonte: IAT / Governo do Paraná)",
+        categoria: "local",
+        imagem: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1200",
+        data: "20/01/2026",
+        destaque: false,
+        noCarrossel: true
     },
 
-    // --- DESTAQUES (3 NOTÍCIAS) ---
-    { 
-        id: 1, titulo: "PSS CAMPINA GRANDE DO SUL: Edital aberto com salários que chegam a R$ 16.500,00", 
-        resumo: "O novo Processo Seletivo Simplificado visa preencher cargos estratégicos na saúde e educação. Há vagas para médicos especialistas, professores de ensino fundamental e engenheiros civis. As inscrições devem ser realizadas exclusivamente via portal oficial. (Fonte: Diário Oficial do Município)", 
-        categoria: "local", imagem: "https://images.unsplash.com/photo-1450101499163-c8848c66ca85?q=80&w=800", 
-        data: "07/01/2026", destaque: true, noCarrossel: false 
-    },
-    { 
-        id: 2, titulo: "CRIME ORGANIZADO: Grande operação policial desarticula grupo de tráfico na BR-116", 
-        resumo: "Em uma ação coordenada entre a Polícia Civil e Militar, diversos mandados de busca e apreensão foram cumpridos nas primeiras horas de hoje. A operação foca em neutralizar a distribuição de entorpecentes que utilizava o trecho de Campina como rota logística. (Fonte: PM-PR/PCPR)", 
-        categoria: "segurança", imagem: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?q=80&w=800", 
-        data: "07/01/2026", destaque: true, noCarrossel: false 
-    },
-    { 
-        id: 3, titulo: "REFERÊNCIA MÉDICA: Hospital Angelina Caron inaugura ala tecnológica de Transplantes", 
-        resumo: "O hospital, que já é referência nacional, deu um salto de modernidade com a inauguração de dez novos leitos de UTI equipados com inteligência artificial para monitoramento cardíaco, otimizando o sucesso de cirurgias complexas. (Fonte: Assessoria de Comunicação HAC)", 
-        categoria: "saúde", imagem: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?q=80&w=800", 
-        data: "07/01/2026", destaque: true, noCarrossel: false 
-    },
+// --- DESTAQUES (3 NOTÍCIAS) ---
+{ 
+    id: 310,
+    titulo: "CURITIBA EM ALERTA: Temporal provoca alagamentos e queda de energia em vários bairros",
+    resumo: "A forte chuva registrada nas últimas horas causou pontos de alagamento, queda de árvores e interrupções no fornecimento de energia em regiões como CIC, Boqueirão e Sítio Cercado. Equipes da Defesa Civil seguem em monitoramento. (Fonte: Defesa Civil de Curitiba)",
+    categoria: "segurança",
+    imagem: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800",
+    data: "22/01/2026",
+    destaque: true,
+    noCarrossel: false
+},
+{ 
+    id: 311,
+    titulo: "MOBILIDADE URBANA: Prefeitura anuncia novas mudanças no trânsito do Centro de Curitiba",
+    resumo: "As alterações incluem novos sentidos de vias, ajustes semafóricos e ampliação de áreas exclusivas para transporte coletivo, visando melhorar a fluidez nos horários de pico. (Fonte: Prefeitura de Curitiba / Setran)",
+    categoria: "infraestrutura",
+    imagem: "https://images.unsplash.com/photo-1576765607924-3f7b8410a787",
+    data: "21/01/2026",
+    destaque: true,
+    noCarrossel: false
+},
+{ 
+    id: 312,
+    titulo: "SAÚDE PÚBLICA: Hospitais de Curitiba registram alta procura por atendimentos de virose",
+    resumo: "Unidades de pronto atendimento e hospitais da capital enfrentam aumento significativo de casos de síndrome gripal, principalmente após o período de calor intenso. (Fonte: Secretaria Municipal da Saúde)",
+    categoria: "saúde",
+    imagem: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d",
+    data: "21/01/2026",
+    destaque: true,
+    noCarrossel: false
+},
 
-    // --- RECENTES (6 NOTÍCIAS) ---
-    { id: 4, titulo: "INFRAESTRUTURA: Ciclovia do Caqui recebe iluminação inteligente em toda sua extensão", resumo: "O novo sistema de LED com sensores de movimento visa garantir economia de energia e maior segurança para os ciclistas que utilizam a via durante o período noturno e madrugadas. (Fonte: Sec. de Obras)", categoria: "local", imagem: "https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?q=80&w=800", data: "06/01/2026", destaque: false },
-    { id: 5, titulo: "ESPORTE AMADOR: Campeonato Municipal tem rodada de abertura com recorde de gols", resumo: "O Estádio Municipal de Campina Grande do Sul foi palco de grandes confrontos. Os times locais demonstraram alto nível técnico e as arquibancadas ficaram lotadas pelos torcedores apaixonados. (Fonte: Sec. de Esportes)", categoria: "esportes", imagem: "https://images.unsplash.com/photo-1574629810360-7efbbe195018?q=80&w=800", data: "06/01/2026", destaque: false },
-    { id: 6, titulo: "TRÂNSITO: Obras de readequação no trevo de acesso entram em fase final de sinalização", resumo: "A intervenção viária promete eliminar os pontos de congestionamento e reduzir drasticamente o índice de acidentes laterais na entrada principal da cidade. Motoristas devem redobrar atenção. (Fonte: Arteris Planalto Sul)", categoria: "infraestrutura", imagem: "https://static.portaldaindustria.com.br/portaldaindustria/noticias/media/imagem_plugin/shutterstock_VerenJn.jpg", data: "05/01/2026", destaque: false },
-    { id: 7, titulo: "EDUCAÇÃO: Secretaria inicia distribuição de kits escolares modernos para 5 mil alunos", resumo: "Pela primeira vez, os kits contam com materiais de alto padrão e tablets para alunos do ensino fundamental, visando a inclusão digital e a modernização do aprendizado na rede pública. (Fonte: Sec. de Educação)", categoria: "local", imagem: "https://images.unsplash.com/photo-1453749024858-4bca89bd9edc?q=80&w=800", data: "05/01/2026", destaque: false },
-    { id: 8, titulo: "MEIO AMBIENTE: Novo cronograma de Coleta Seletiva é expandido para todos os bairros", resumo: "O projeto 'Campina Sustentável' agora conta com caminhões dedicados exclusivamente ao lixo reciclável em dias alternados, buscando reduzir o impacto ambiental e gerar renda para cooperativas. (Fonte: Sec. de Meio Ambiente)", categoria: "local", imagem: "https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?q=80&w=800", data: "04/01/2026", destaque: false },
-    { id: 9, titulo: "GASTRONOMIA: Restaurantes locais lançam pratos exclusivos para o Festival do Caqui", resumo: "Chefes da região exploram a versatilidade da fruta em pratos doces e salgados, atraindo críticos gastronômicos e turistas de todo o estado para a rota culinária de Campina. (Fonte: Portal RMC)", categoria: "local", imagem: "https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=800", data: "04/01/2026", destaque: false }
+
+// --- RECENTES / ÚLTIMAS NOTÍCIAS ---
+{ 
+    id: 420,
+    titulo: "TRÂNSITO: Acidente na Linha Verde causa lentidão no sentido Bairro–Centro",
+    resumo: "A colisão envolvendo dois veículos ocorreu no início da manhã e provocou filas quilométricas. Agentes da Setran atuaram no local para orientar motoristas. (Fonte: Setran Curitiba)",
+    categoria: "segurança",
+    imagem: "https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=800",
+    data: "22/01/2026",
+    destaque: false
+},
+{ 
+    id: 421,
+    titulo: "CLIMA: Temperaturas sobem e Curitiba pode registrar um dos dias mais quentes do mês",
+    resumo: "Segundo o Simepar, a capital pode ultrapassar os 30°C, com sensação térmica ainda maior durante a tarde. A recomendação é reforçar hidratação. (Fonte: Simepar)",
+    categoria: "local",
+    imagem: "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?q=80&w=800",
+    data: "22/01/2026",
+    destaque: false
+},
+{ 
+    id: 422,
+    titulo: "URBANO: Movimento aumenta no Centro de Curitiba com início da volta às aulas",
+    resumo: "Com o retorno gradual dos estudantes, o comércio e o transporte público registram maior fluxo nos horários de pico. (Fonte: Associação Comercial do Paraná)",
+    categoria: "local",
+    imagem: "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d",
+    data: "21/01/2026",
+    destaque: false
+},
+{ 
+    id: 423,
+    titulo: "MEIO AMBIENTE: Parques de Curitiba registram alta visitação durante o verão",
+    resumo: "Espaços como Barigui, Tingui e São Lourenço seguem como opção de lazer para moradores e turistas nos dias de calor. (Fonte: Secretaria do Meio Ambiente)",
+    categoria: "local",
+    imagem: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+    data: "21/01/2026",
+    destaque: false
+},
+{ 
+    id: 424,
+    titulo: "SEGURANÇA: Operação policial intensifica abordagens em bairros da capital",
+    resumo: "A ação tem como foco a prevenção de crimes e o reforço do policiamento ostensivo em áreas com maior índice de ocorrências. (Fonte: PMPR)",
+    categoria: "segurança",
+    imagem: "https://images.unsplash.com/photo-1542838132-92c53300491e",
+    data: "20/01/2026",
+    destaque: false
+},
+{ 
+    id: 425,
+    titulo: "COTIDIANO: Feiras livres movimentam bairros de Curitiba nos fins de semana",
+    resumo: "Moradores aproveitam as feiras para compra de produtos frescos e artesanais, fortalecendo a economia local. (Fonte: Prefeitura de Curitiba)",
+    categoria: "local",
+    imagem: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800",
+    data: "20/01/2026",
+    destaque: false
+},
+
 ];
