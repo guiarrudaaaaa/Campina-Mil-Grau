@@ -1,153 +1,151 @@
 const noticias = [
-    // --- CARROSSEL (6 NOTÍCIAS) ---
+    // --- CARROSSEL (6 NOTÍCIAS) - FOCO EM IMPACTO E CARNAVAL ---
     { 
         id: 201,
-        titulo: "TEMPESTADE FORTE: Defesa Civil emite alerta para Curitiba e Região Metropolitana",
-        resumo: "(Fonte: Simepar / Defesa Civil do Paraná)",
+        titulo: "CARNAVAL 2026: BR-116 tem 10km de lentidão em Campina Grande do Sul",
+        resumo: "(Fonte: Arteris Planalto Sul / PRF)",
         categoria: "segurança",
-        imagem: "https://images.unsplash.com/photo-1500674425229-f692875b0ab7?q=80&w=1200",
-        data: "22/01/2026",
+        imagem: "https://imgs.search.brave.com/X73zZgEM5wI8_p7aYzOxRO79uprHMjZD9Q3XFh5mB80/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tYXJr/ZXRwbGFjZS5jYW52/YS5jb20va0JhTEEv/TUFHaVQxa0JhTEEv/MS90bC9jYW52YS10/aGUtYmVzdC1jYXJu/YXZhbC1pbi10aGUt/d29ybGQtTUFHaVQx/a0JhTEEuanBn",
+        data: "14/02/2026",
         destaque: false,
         noCarrossel: true
     },
     { 
         id: 202,
-        titulo: "VÍDEO VIRAL: Tornado é registrado em São José dos Pinhais e assusta moradores",
-        resumo: "(Fonte: Defesa Civil / Redes Sociais)",
-        categoria: "segurança",
-        imagem: "https://images.unsplash.com/photo-1500673922987-e212871fec22?q=80&w=1200",
-        data: "22/01/2026",
+        titulo: "BBB 26: Madrugada de Carnaval tem expulsão por agressão e choca internautas",
+        resumo: "(Fonte: G1 Entretenimento / TV Globo)",
+        categoria: "entretenimento",
+        imagem: "https://images.pexels.com/photos/2510428/pexels-photo-2510428.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        data: "14/02/2026",
         destaque: false,
         noCarrossel: true
     },
     { 
         id: 203,
-        titulo: "OBRAS NA RMC: Contorno Norte tem interdições e trânsito intenso nesta semana",
-        resumo: "(Fonte: DER-PR)",
-        categoria: "infraestrutura",
-        imagem: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200",
-        data: "21/01/2026",
+        titulo: "ALERTA LARANJA: Simepar prevê temporais com granizo na RMC neste sábado",
+        resumo: "(Fonte: Simepar)",
+        categoria: "segurança",
+        imagem: "https://images.pexels.com/photos/1162251/pexels-photo-1162251.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        data: "14/02/2026",
         destaque: false,
         noCarrossel: true
     },
     { 
         id: 204,
-        titulo: "SEGURANÇA REFORÇADA: PM intensifica operações em Curitiba e cidades da RMC",
-        resumo: "(Fonte: Polícia Militar do Paraná)",
-        categoria: "segurança",
-        imagem: "https://www.seguranca.pr.gov.br/sites/default/arquivos_restritos/files/imagem/2023-08/falcao.jpg",
-        data: "21/01/2026",
+        titulo: "PARANAENSE: Athletico e Coritiba fazem clássico decisivo amanhã no Couto",
+        resumo: "(Fonte: Globo Esporte PR)",
+        categoria: "esportes",
+        imagem: "https://images.pexels.com/photos/46798/the-ball-stadion-football-the-pitch-46798.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        data: "14/02/2026",
         destaque: false,
         noCarrossel: true
     },
     { 
         id: 205,
-        titulo: "SAÚDE EM ALERTA: Aumento de casos de viroses preocupa hospitais da Grande Curitiba",
-        resumo: "(Fonte: Secretaria de Estado da Saúde)",
-        categoria: "saúde",
-        imagem: "https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?q=80&w=1200",
-        data: "20/01/2026",
+        titulo: "FESTA DO CAQUI: Ana Castela confirmada como show de abertura em Campina",
+        resumo: "(Fonte: Prefeitura de Campina Grande do Sul)",
+        categoria: "local",
+        imagem: "https://images.pexels.com/photos/1763075/pexels-photo-1763075.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        data: "13/02/2026",
         destaque: false,
         noCarrossel: true
     },
     { 
         id: 206,
-        titulo: "TURISMO EM ALTA: Pico Paraná registra recorde de visitantes no verão",
-        resumo: "(Fonte: IAT / Governo do Paraná)",
-        categoria: "local",
-        imagem: "https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?q=80&w=1200",
-        data: "20/01/2026",
+        titulo: "SAÚDE: Campina inicia vacinação contra nova variante de gripe na segunda",
+        resumo: "(Fonte: Secretaria Municipal de Saúde)",
+        categoria: "saúde",
+        imagem: "https://images.pexels.com/photos/4021775/pexels-photo-4021775.jpeg?auto=compress&cs=tinysrgb&w=1200",
+        data: "13/02/2026",
         destaque: false,
         noCarrossel: true
     },
 
-// --- DESTAQUES (3 NOTÍCIAS) ---
-{ 
-    id: 310,
-    titulo: "CURITIBA EM ALERTA: Temporal provoca alagamentos e queda de energia em vários bairros",
-    resumo: "A forte chuva registrada nas últimas horas causou pontos de alagamento, queda de árvores e interrupções no fornecimento de energia em regiões como CIC, Boqueirão e Sítio Cercado. Equipes da Defesa Civil seguem em monitoramento. (Fonte: Defesa Civil de Curitiba)",
-    categoria: "segurança",
-    imagem: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?q=80&w=800",
-    data: "22/01/2026",
-    destaque: true,
-    noCarrossel: false
-},
-{ 
-    id: 311,
-    titulo: "MOBILIDADE URBANA: Prefeitura anuncia novas mudanças no trânsito do Centro de Curitiba",
-    resumo: "As alterações incluem novos sentidos de vias, ajustes semafóricos e ampliação de áreas exclusivas para transporte coletivo, visando melhorar a fluidez nos horários de pico. (Fonte: Prefeitura de Curitiba / Setran)",
-    categoria: "infraestrutura",
-    imagem: "https://images.unsplash.com/photo-1576765607924-3f7b8410a787",
-    data: "21/01/2026",
-    destaque: true,
-    noCarrossel: false
-},
-{ 
-    id: 312,
-    titulo: "SAÚDE PÚBLICA: Hospitais de Curitiba registram alta procura por atendimentos de virose",
-    resumo: "Unidades de pronto atendimento e hospitais da capital enfrentam aumento significativo de casos de síndrome gripal, principalmente após o período de calor intenso. (Fonte: Secretaria Municipal da Saúde)",
-    categoria: "saúde",
-    imagem: "https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d",
-    data: "21/01/2026",
-    destaque: true,
-    noCarrossel: false
-},
+    // --- DESTAQUES (3 NOTÍCIAS) - AS MAIS LIDAS ---
+    { 
+        id: 310,
+        titulo: "TRÂNSITO CRÍTICO: Rodovias que ligam Curitiba ao Litoral param no feriado",
+        resumo: "A descida para as praias paranaenses registra fluxo de 2.500 carros por hora. O tempo de viagem triplicou na manhã deste sábado. (Fonte: Arteris Litoral Sul)",
+        categoria: "segurança",
+        imagem: "https://images.pexels.com/photos/3311574/pexels-photo-3311574.jpeg?auto=compress&cs=tinysrgb&w=800",
+        data: "14/02/2026",
+        destaque: true,
+        noCarrossel: false
+    },
+    { 
+        id: 311,
+        titulo: "BBB 26: Prova do Anjo é de resistência e dura mais de 8 horas",
+        resumo: "Os participantes enfrentam calor e jatos de água gelada na disputa que garante a imunidade e o Castigo do Monstro de Carnaval. (Fonte: Metrópoles)",
+        categoria: "entretenimento",
+        imagem: "https://imgs.search.brave.com/_xDOfqj8CITIUPOVHvitLnJv3wdI906jZbQZC2opE0Q/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90cmFj/a2xpc3QuY29tLmJy/L3dwLWNvbnRlbnQv/dXBsb2Fkcy9tZWRp/YS8yMDI2LzAyL1do/YXRzQXBwLUltYWdl/LTIwMjYtMDItMDct/YXQtMTcuMTQuMjIt/ZTE3NzA0OTU3Mzg3/MTEuanBlZw",
+        data: "14/02/2026",
+        destaque: true,
+        noCarrossel: false
+    },
+    { 
+        id: 312,
+        titulo: "OPERAÇÃO VERÃO: Polícia Militar apreende drogas e armas em Quatro Barras",
+        resumo: "Ação coordenada visava desarticular grupo que planejava festas clandestinas na região da represa durante o Carnaval. (Fonte: PMPR)",
+        categoria: "segurança",
+        imagem: "https://images.pexels.com/photos/9240011/pexels-photo-9240011.jpeg?auto=compress&cs=tinysrgb&w=800",
+        data: "13/02/2026",
+        destaque: true,
+        noCarrossel: false
+    },
 
-
-// --- RECENTES / ÚLTIMAS NOTÍCIAS ---
-{ 
-    id: 420,
-    titulo: "TRÂNSITO: Acidente na Linha Verde causa lentidão no sentido Bairro–Centro",
-    resumo: "A colisão envolvendo dois veículos ocorreu no início da manhã e provocou filas quilométricas. Agentes da Setran atuaram no local para orientar motoristas. (Fonte: Setran Curitiba)",
-    categoria: "segurança",
-    imagem: "https://images.unsplash.com/photo-1548013146-72479768bada?q=80&w=800",
-    data: "22/01/2026",
-    destaque: false
-},
-{ 
-    id: 421,
-    titulo: "CLIMA: Temperaturas sobem e Curitiba pode registrar um dos dias mais quentes do mês",
-    resumo: "Segundo o Simepar, a capital pode ultrapassar os 30°C, com sensação térmica ainda maior durante a tarde. A recomendação é reforçar hidratação. (Fonte: Simepar)",
-    categoria: "local",
-    imagem: "https://images.unsplash.com/photo-1501594907352-04cda38ebc29?q=80&w=800",
-    data: "22/01/2026",
-    destaque: false
-},
-{ 
-    id: 422,
-    titulo: "URBANO: Movimento aumenta no Centro de Curitiba com início da volta às aulas",
-    resumo: "Com o retorno gradual dos estudantes, o comércio e o transporte público registram maior fluxo nos horários de pico. (Fonte: Associação Comercial do Paraná)",
-    categoria: "local",
-    imagem: "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d",
-    data: "21/01/2026",
-    destaque: false
-},
-{ 
-    id: 423,
-    titulo: "MEIO AMBIENTE: Parques de Curitiba registram alta visitação durante o verão",
-    resumo: "Espaços como Barigui, Tingui e São Lourenço seguem como opção de lazer para moradores e turistas nos dias de calor. (Fonte: Secretaria do Meio Ambiente)",
-    categoria: "local",
-    imagem: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
-    data: "21/01/2026",
-    destaque: false
-},
-{ 
-    id: 424,
-    titulo: "SEGURANÇA: Operação policial intensifica abordagens em bairros da capital",
-    resumo: "A ação tem como foco a prevenção de crimes e o reforço do policiamento ostensivo em áreas com maior índice de ocorrências. (Fonte: PMPR)",
-    categoria: "segurança",
-    imagem: "https://images.unsplash.com/photo-1542838132-92c53300491e",
-    data: "20/01/2026",
-    destaque: false
-},
-{ 
-    id: 425,
-    titulo: "COTIDIANO: Feiras livres movimentam bairros de Curitiba nos fins de semana",
-    resumo: "Moradores aproveitam as feiras para compra de produtos frescos e artesanais, fortalecendo a economia local. (Fonte: Prefeitura de Curitiba)",
-    categoria: "local",
-    imagem: "https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=800",
-    data: "20/01/2026",
-    destaque: false
-},
-
+    // --- RECENTES / ÚLTIMAS NOTÍCIAS (6 NOTÍCIAS) ---
+    { 
+        id: 420,
+        titulo: "CONCURSO: Campina Grande do Sul abre 50 vagas para nível médio",
+        resumo: "Edital publicado nesta sexta-feira traz oportunidades para áreas administrativas com salários de até R$ 4.200,00. (Fonte: Portal da Transparência)",
+        categoria: "local",
+        imagem: "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=800",
+        data: "13/02/2026",
+        destaque: false
+    },
+    { 
+        id: 421,
+        titulo: "BBB 26: Terceiro eliminado da edição revela mágoa com grupo Camarote",
+        resumo: "Em entrevista ao Bate-Papo BBB, o ex-participante criticou a soberba de alguns famosos dentro da casa. (Fonte: CNN Brasil)",
+        categoria: "entretenimento",
+        imagem: "https://imgs.search.brave.com/Bs6Yb2rpkQuxwrKefcKdJC2cX7iuNYoTPNhhYWVvInc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9wMi50/cnJzZi5jb20vaW1h/Z2UvZmdldC9jZi83/NzQvMC9pbWFnZXMu/dGVycmEuY29tLzIw/MjYvMDIvMDIvMTMy/OTAyMjk2OS1iYmIt/MjYtYW5hLXBhdWxh/LWJyaWdpZG8tZS1s/ZWFuZHJvLWVzdGFv/LW5vLXRlcmNlaXJv/LXBhcmVkYW8ucG5n",
+        data: "12/02/2026",
+        destaque: false
+    },
+    { 
+        id: 422,
+        titulo: "EDUCAÇÃO: Volta às aulas na RMC terá reforço no transporte escolar",
+        resumo: "Prefeituras da região metropolitana anunciam novos ônibus e rotas otimizadas para o início do ano letivo pós-carnaval. (Fonte: AEN Paraná)",
+        categoria: "local",
+        imagem: "https://images.pexels.com/photos/159711/books-bookstore-book-reading-159711.jpeg?auto=compress&cs=tinysrgb&w=800",
+        data: "12/02/2026",
+        destaque: false
+    },
+    { 
+        id: 423,
+        titulo: "MERCADO DA BOLA: Coritiba fecha com atacante vindo do futebol japonês",
+        resumo: "O jogador de 26 anos chega com status de titular para reforçar o elenco no segundo turno do estadual. (Fonte: Bem Paraná)",
+        categoria: "esportes",
+        imagem: "https://images.pexels.com/photos/209637/pexels-photo-209637.jpeg?auto=compress&cs=tinysrgb&w=800",
+        data: "11/02/2026",
+        destaque: false
+    },
+    { 
+        id: 424,
+        titulo: "TECNOLOGIA: Posto de saúde do Jd. Paulista implementa prontuário digital",
+        resumo: "Iniciativa visa agilizar as consultas e garantir que o histórico do paciente esteja disponível em toda a rede. (Fonte: RIC Mais)",
+        categoria: "local",
+        imagem: "https://images.pexels.com/photos/123335/pexels-photo-123335.jpeg?auto=compress&cs=tinysrgb&w=800",
+        data: "11/02/2026",
+        destaque: false
+    },
+    { 
+        id: 425,
+        titulo: "ECONOMIA: Vendas de Carnaval superam expectativas no comércio de Curitiba",
+        resumo: "Setor de vestuário e adereços registrou alta de 15% em relação ao ano passado, segundo a ACP. (Fonte: Gazeta do Povo)",
+        categoria: "local",
+        imagem: "https://imgs.search.brave.com/OklBXgU9Pu2NkRDJTBzo16VKONr6GvY6DUZRbY8xid8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9jbmRs/Lm9yZy5ici92YXJl/am9zYS93cC1jb250/ZW50L3VwbG9hZHMv/MjAyNS8wMS9UdXJp/c21vLWUtQ29tZXJj/aW8tTG9jYWwtbm8t/Q2FybmF2YWwtQmVu/ZWZpY2lvcy1wYXJh/LW8tVmFyZWpvLVJl/Z2lvbmFsLTExMDB4/NTUwLmpwZw",
+        data: "10/02/2026",
+        destaque: false
+    },
 ];
