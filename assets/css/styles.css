@@ -638,3 +638,322 @@ body {
     .img-fit-tall { height: 120px !important; }
     .vip-title { font-size: 2.8rem; }
 }
+
+/* [WIDGETS DE UTILIDADE - CAMPINA MIL GRAU] */
+.utility-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    margin: 40px auto;
+    position: relative;
+    z-index: 10;
+}
+
+.utility-card {
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 18px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    transition: var(--transition-smooth);
+}
+
+.utility-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--primary);
+    background: rgba(255, 255, 255, 0.07);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+}
+
+.u-icon-box {
+    width: 60px;
+    height: 60px;
+    background: rgba(196, 30, 58, 0.1);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: var(--primary);
+}
+
+.u-info-box { display: flex; flex-direction: column; }
+.u-tag { 
+    font-size: 11px; 
+    font-weight: 800; 
+    color: #888; 
+    letter-spacing: 1.5px; 
+    text-transform: uppercase; 
+}
+.u-data { 
+    font-family: 'Bebas Neue'; 
+    font-size: 2.2rem; 
+    color: #fff; 
+    line-height: 1;
+    margin-top: 5px;
+}
+
+.status-live {
+    font-size: 12px;
+    color: #25d366; /* Verde Whatsapp */
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.status-live::before {
+    content: '';
+    width: 8px;
+    height: 8px;
+    background: #25d366;
+    border-radius: 50%;
+    display: inline-block;
+    animation: pulse-green 2s infinite;
+}
+
+@keyframes pulse-green {
+    0% { opacity: 1; }
+    50% { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+@media (max-width: 768px) {
+    .utility-wrapper { grid-template-columns: 1fr; padding: 0 15px; }
+}
+.u-details {
+    display: flex;
+    gap: 12px;
+    margin-top: 8px;
+    font-size: 12px;
+    color: #aaa;
+    font-weight: 600;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 8px;
+}
+
+.u-details span i {
+    color: var(--primary);
+    font-size: 10px;
+}
+
+.status-ok { color: #25d366; font-weight: 800; }
+
+/* Container de Utilidades */
+.utility-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    margin: 40px auto;
+}
+
+.utility-card {
+    background: linear-gradient(145deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.01) 100%);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 20px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    backdrop-filter: blur(10px);
+    transition: all 0.4s ease;
+}
+
+.utility-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.08);
+}
+
+/* Ícones com Gradiente */
+.u-icon-box {
+    width: 65px;
+    height: 65px;
+    background: linear-gradient(135deg, var(--primary) 0%, #7a1224 100%);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: white;
+    box-shadow: 0 10px 20px rgba(196, 30, 58, 0.3);
+}
+
+/* Textos Principais */
+.u-tag { 
+    font-size: 10px; 
+    font-weight: 800; 
+    color: var(--primary); /* Nome da cidade/mercado em vermelho fica mais vivo */
+    letter-spacing: 1.5px; 
+    text-transform: uppercase; 
+}
+
+.u-data { 
+    font-family: 'Bebas Neue'; 
+    font-size: 2.4rem; 
+    color: #fff; 
+    line-height: 1.1;
+}
+
+/* Informações Recheadas (Rodapé do Card) */
+.u-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.u-details span {
+    font-size: 12px;
+    font-weight: 700;
+    color: #efefef; /* Texto mais claro para ler melhor */
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.u-details b { color: #25d366; } /* Destaque para o "LIVRE" ou "OK" */
+
+.u-details {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 13px;
+    font-weight: 600;
+    color: #ccc; /* Deixa o texto cinza claro para ler bem */
+}
+
+.u-details i {
+    font-size: 11px;
+}
+
+/* Brilho extra nos números principais */
+.u-data {
+    color: #ffffff !important;
+    text-shadow: 0 0 15px rgba(255,255,255,0.2);
+}
+.fade-in-u {
+    animation: fadeInUtility 0.8s ease forwards;
+}
+
+@keyframes fadeInUtility {
+    from { opacity: 0; transform: translateY(5px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Garante que o container tenha altura fixa para não "pular" o site */
+.u-info-box {
+    min-height: 80px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.utility-dashboard {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 25px;
+    margin: 40px auto;
+}
+
+.dashboard-col {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    transition: var(--transition-smooth);
+}
+
+.dashboard-col:hover { border-color: var(--primary); background: rgba(255, 255, 255, 0.05); }
+
+.col-header {
+    font-family: 'Bebas Neue';
+    font-size: 1.5rem;
+    color: var(--primary);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.main-data {
+    font-family: 'Bebas Neue';
+    font-size: 3.5rem;
+    line-height: 1;
+    margin-bottom: 25px;
+    color: #fff;
+}
+
+.main-data small { font-family: 'Inter'; font-size: 1rem; color: #888; display: block; }
+
+.data-list { list-style: none; padding: 0; }
+
+.data-list li {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.data-list li:last-child { border: none; }
+.data-list li span { color: #aaa; }
+.data-list li b { color: #fff; }
+
+.status-ok { color: #25d366 !important; }
+.dashboard-col {
+    min-height: 450px; /* Garante que as caixas fiquem grandes e iguais */
+    display: flex;
+    flex-direction: column;
+}
+
+.data-list {
+    flex-grow: 1; /* Faz a lista esticar para preencher o fundo da caixa */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; /* Distribui as linhas igualmente */
+}
+
+.data-list li {
+    padding: 12px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+}
+
+.data-list li:last-child {
+    border-bottom: none;
+}
+@media (max-width: 768px) {
+    .dashboard-col {
+        max-height: 500px;
+        overflow-y: auto;
+    }
+}
+/* Deixa a barra de rolagem interna das colunas fininha e elegante */
+.dashboard-col::-webkit-scrollbar {
+    width: 4px;
+}
+.dashboard-col::-webkit-scrollbar-thumb {
+    background: var(--primary);
+    border-radius: 10px;
+}
+.dashboard-col {
+    /* ... seu código atual ... */
+    padding-right: 25px; /* Dá um respiro para a scrollbar não encostar no texto */
+}
+.glass-effect {
+    background: rgba(255, 255, 255, 0.03) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37) !important;
+}
+.news-card:hover, .vip-card:hover, .utility-card:hover {
+    box-shadow: 0 0 20px rgba(196, 30, 58, 0.4);
+    border-color: var(--primary) !important;
+    transform: translateY(-10px) scale(1.02);
+}
